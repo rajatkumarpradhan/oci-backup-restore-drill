@@ -1,0 +1,11 @@
+{
+  "_comment": "SIMULATED restore drill document, hand-written to demo the planner. Not real backup data.",
+  "objectives": {"rpo_minutes": 1440, "rto_minutes": 240},
+  "backup": {"frequency_minutes": 1440, "retention_days": 30, "full_backup_days": 7},
+  "steps": [
+    {"name": "restore volume from latest full backup", "minutes": 90},
+    {"name": "attach restored volume to drill host", "minutes": 15},
+    {"name": "verify row counts against source", "minutes": 20},
+    {"name": "run smoke queries", "minutes": 10}
+  ]
+}
